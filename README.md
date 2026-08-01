@@ -1,4 +1,4 @@
-# Payrollia
+# Payroll Chatbot
 
 Assistente de educação financeira que funciona dentro do WhatsApp. Produto em produção, com usuários reais e cobrança ativa via PIX e cartão.
 
