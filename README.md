@@ -6,6 +6,20 @@ Este repositório é uma vitrine técnica. O código de produção é privado po
 
 Site: [payrollia.com.br](https://payrollia.com.br)
 
+## Como se parece
+
+Conversa no WhatsApp, com perfil de investidor e dados reais de mercado:
+
+![Conversa no WhatsApp com o assistente](assets/chat.png)
+
+Landing page do produto:
+
+![Landing page da Payrollia](assets/landing.png)
+
+Painel administrativo:
+
+![Painel administrativo](assets/admin.png)
+
 ## O que o produto faz
 
 O usuário salva um número, manda uma mensagem no WhatsApp e conversa com um assistente que responde dúvidas sobre investimentos. O sistema identifica o perfil de investidor por um questionário baseado nas normas da CVM, consulta dados reais de mercado (B3, Banco Central, Boletim Focus) e responde com linguagem simples. Existe um plano gratuito com limite de perguntas e planos pagos com cobrança recorrente.
@@ -52,6 +66,4 @@ Camadas ativas em produção: Helmet, rate limiting por IP, CORS restrito aos do
 
 ## Autor
 
-Gustavo Gomes. Ex-mercado financeiro (XP e Safra), ex-Marinha do Brasil, formando em Análise e Desenvolvimento de Sistemas pela FIAP. Construindo a Payrollia solo desde o início de 2026.
-
-Outros projetos: [licita-forense](https://github.com/gustavogomes-dv/licita-forense), [auditoria-obras-anomalias](https://github.com/gustavogomes-dv/auditoria-obras-anomalias)
+Gustavo Gomes
