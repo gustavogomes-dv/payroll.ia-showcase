@@ -8,15 +8,15 @@ Site: [payrollia.com.br](https://payrollia.com.br)
 
 ## Como se parece
 
-Conversa no WhatsApp, com perfil de investidor e dados reais de mercado:
+Conversa no WhatsApp. O usuário pergunta como está a bolsa e recebe Ibovespa, Selic, CDI, IPCA e projeções do Boletim Focus, todos buscados na hora de fontes oficiais:
 
-![Conversa no WhatsApp com o assistente](assets/chat.png)
+![Conversa no WhatsApp com dados reais de mercado](assets/chat.png)
 
-Landing page do produto:
+Landing page, com a lista de integrações de dados e pagamento que sustentam o produto:
 
 ![Landing page da Payrollia](assets/landing.png)
 
-Painel administrativo:
+Painel administrativo, com receita recorrente, funil de onboarding e distribuição de perfis de investidor:
 
 ![Painel administrativo](assets/admin.png)
 
@@ -66,4 +66,4 @@ Camadas ativas em produção: Helmet, rate limiting por IP, CORS restrito aos do
 
 ## Autor
 
-Gustavo Gomes
+Gustavo Gomes.
